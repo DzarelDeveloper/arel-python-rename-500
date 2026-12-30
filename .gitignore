@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+rename_manifest.json
+dry_run_report.txt
+photos_working/Foto_Keluarga_*.jpg
